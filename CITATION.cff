@@ -4,10 +4,7 @@ type: software
 title: "evals-agentic-control: Pre-registered adversarial-prompt battery for agentic computer-use safety"
 abstract: "Pre-registered adversarial-prompt battery run against frontier and open-weight language models through a capability-gated computer-use harness. Hypotheses and falsifiers registered before runs via pre-registration. Type-I (overclaim) and Type-II (missed risk) catches recorded per verdict. AGPL-3.0."
 authors:
-  - family-names: Collins
-    given-names: Sean
-    email: sean@sunlitmoon.online
-    affiliation: independent
+  - name: SMC17
 url: "https://github.com/SMC17/evals-agentic-control"
 repository-code: "https://github.com/SMC17/evals-agentic-control"
 version: "0.2.1-alpha"
